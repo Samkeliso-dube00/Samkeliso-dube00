@@ -33,26 +33,26 @@ I believe in learning by building real systems, solving technical problems, and 
 *Technologies below reflect tools used across completed infrastructure deployments and ongoing hands-on labs.*
 
 **☁️ Cloud & Infrastructure**  
-![AWS](https://img.shields.io/badge/AWS-0E4D29?style=flat-square&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0E4D29?style=flat-square&logo=microsoft-azure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-0E4D29?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0E4D29?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 
 **⚙️ Infrastructure as Code & Configuration**  
-![Terraform](https://img.shields.io/badge/Terraform-0E4D29?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-0E4D29?style=flat-square&logo=ansible&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-0E4D29?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-0E4D29?style=for-the-badge&logo=ansible&logoColor=white)
 
 **🐧 Systems & Scripting**  
-![Linux](https://img.shields.io/badge/Linux-0E4D29?style=flat-square&logo=linux&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-0E4D29?style=flat-square&logo=ubuntu&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-0E4D29?style=flat-square&logo=gnu-bash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0E4D29?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-0E4D29?style=for-the-badge&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-0E4D29?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-0E4D29?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0E4D29?style=for-the-badge&logo=git&logoColor=white)
 
 **📦 Containers & Orchestration**  
-![Docker](https://img.shields.io/badge/Docker-0E4D29?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0E4D29?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0E4D29?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0E4D29?style=for-the-badge&logo=kubernetes&logoColor=white)
 
 **🚀 CI/CD & Web Infrastructure**  
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0E4D29?style=flat-square&logo=github-actions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-0E4D29?style=flat-square&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0E4D29?style=for-the-badge&logo=github-actions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-0E4D29?style=for-the-badge&logo=nginx&logoColor=white)
 
 **🔍 Engineering Practices**  
 `Cloud Networking` · `SSH` · `Linux Permissions` · `Troubleshooting` · `Technical Documentation`
