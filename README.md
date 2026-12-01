@@ -14,11 +14,17 @@
 
 ## 👋 About Me
 
-I'm **Samkeliso Dube**, a Junior DevOps and Cloud Engineer from Zimbabwe. I studied **Cloud Engineering at AltSchool Africa** and completed a DevOps internship with **The CloudAdvisory Oy**.
+I'm **Samkeliso Dube**, a Junior DevOps and Cloud Engineer from Zimbabwe, with Cloud Engineering training from **AltSchool Africa** and hands-on DevOps internship experience at **The CloudAdvisory Oy**.
 
-I'm interested in building and understanding the systems behind reliable application delivery, from Linux and cloud infrastructure to automation, containers and CI/CD.
+I have practical experience deploying a **three-tier application on AWS** and enjoy building, deploying, and troubleshooting cloud infrastructure and application environments.
 
-I learn by working through practical projects, troubleshooting issues and documenting the process. My focus is on developing solid engineering fundamentals and becoming more confident working with real-world infrastructure.
+My technical interests include **AWS, Linux, Infrastructure as Code, configuration management, containerisation, and CI/CD**. Through hands-on projects, I'm developing my skills with Terraform, Ansible, Docker, Kubernetes, and deployment automation.
+
+I believe in learning by building real systems, solving technical problems, and documenting my work clearly.
+
+**Currently focused on:** AWS & Cloud Infrastructure · Terraform & Ansible · Docker & Kubernetes · CI/CD & Observability
+
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/samkeliso-dube03/)
 
 ---
 
