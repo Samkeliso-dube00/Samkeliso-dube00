@@ -54,9 +54,7 @@ I believe in learning by building real systems, solving technical problems, and 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0E4D29?style=flat-square&logo=github-actions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-0E4D29?style=flat-square&logo=nginx&logoColor=white)
 
-**🔍 Engineering Practices**
-
-<em>Cloud Networking · SSH · Linux Permissions · Troubleshooting · Technical Documentation</em>
+<p><strong>🔍 Engineering Practices</strong><br><sub><em>Cloud Networking · SSH · Linux Permissions · Troubleshooting · Technical Documentation</em></sub></p>
 ---
 
 
