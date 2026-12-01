@@ -22,8 +22,6 @@ My technical interests include **AWS, Linux, Infrastructure as Code, configurati
 
 I believe in learning by building real systems, solving technical problems, and documenting my work clearly.
 
-**Currently focused on:** AWS & Cloud Infrastructure · Terraform & Ansible · Docker & Kubernetes · CI/CD & Observability
-
 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/samkeliso-dube03/)
 
 ---
@@ -70,13 +68,10 @@ I believe in learning by building real systems, solving technical problems, and 
 
 ## 🎯 Current Focus
 
-- Strengthening AWS services and cloud networking fundamentals.
-- Practising infrastructure provisioning with Terraform.
-- Improving Linux administration and Bash scripting.
-- Building configuration management skills with Ansible.
-- Working with Docker and Kubernetes fundamentals.
-- Understanding CI/CD workflows and deployment automation.
-- Writing clear technical documentation as I learn.
+- Strengthening AWS architecture and cloud networking through hands-on deployments.
+- Building repeatable infrastructure with Terraform and configuration management with Ansible.
+- Practising containerised application delivery with Docker and Kubernetes.
+- Developing CI/CD and observability workflows, while documenting each stage clearly.
 
 ## 🤝 Connect
 
