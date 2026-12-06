@@ -16,14 +16,14 @@ jobs:
           card: stats
           options: username=Samkeliso-dube00&show_icons=true&hide_border=true&bg_color=050B08&title_color=39FF88&icon_color=39FF88&text_color=FFFFFF
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
       - name: Generate language statistics
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
           options: username=Samkeliso-dube00&layout=compact&hide_border=true&bg_color=050B08&title_color=39FF88&text_color=FFFFFF
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
       - name: Save updated cards
         run: |
           git add profile/stats.svg profile/top-langs.svg
