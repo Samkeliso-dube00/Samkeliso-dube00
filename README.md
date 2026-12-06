@@ -60,8 +60,8 @@ I believe in learning by building real systems, solving technical problems, and 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Samkeliso-dube00&show_icons=true&hide_border=true&bg_color=050B08&title_color=39FF88&icon_color=39FF88&text_color=FFFFFF" height="165" alt="GitHub contribution statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samkeliso-dube00&layout=compact&hide_border=true&bg_color=050B08&title_color=39FF88&text_color=FFFFFF" height="165" alt="Most used programming languages" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub contribution statistics" />
+  <img src="./profile/top-langs.svg" height="165" alt="Most used programming languages" />
 </div>
 
 ---
